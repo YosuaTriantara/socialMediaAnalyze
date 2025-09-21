@@ -1,0 +1,70 @@
+{
+  "analysis": {
+    "analysis_timestamp": "2025-09-20T09:34:40.840414+00:00",
+    "processing_time_seconds": 0.0,
+    "processed_posts_count": 27,
+    "trending_topics_count": 1,
+    "total_trending_posts": 19,
+    "sources_with_trending": [
+      "producthunt"
+    ],
+    "config": {
+      "min_posts_per_topic": 3,
+      "max_topics": 10,
+      "keyword_min_frequency": 2
+    }
+  },
+  "trending_topics": [
+    {
+      "name": "discussion + href + link",
+      "keywords": [
+        "discussion",
+        "href",
+        "link"
+      ],
+      "score": 14.245,
+      "post_count": 19,
+      "sources": [
+        "producthunt"
+      ],
+      "source_distribution": {
+        "producthunt": 19
+      },
+      "time_range": {
+        "earliest": "2025-07-17T06:08:09+00:00",
+        "latest": "2025-09-18T13:34:57+00:00",
+        "span_hours": 1519.4466666666667
+      },
+      "created_at": "2025-09-20T09:34:40.839318+00:00",
+      "sample_posts": [
+        {
+          "title": "Google Chrome with AI",
+          "url": "https://www.producthunt.com/products/chrome-ai-edition",
+          "source": "producthunt",
+          "engagement_score": 0.0
+        },
+        {
+          "title": "ElevenLabs Studio 3.0",
+          "url": "https://www.producthunt.com/products/elevenlabs",
+          "source": "producthunt",
+          "engagement_score": 0.0
+        }
+      ]
+    }
+  ],
+  "cycle_info": {
+    "timestamp": "2025-09-20T09:33:54.158752+00:00",
+    "status": "started",
+    "raw_posts_collected": 27,
+    "processed_posts": 27,
+    "trending_topics_found": 1,
+    "trending_posts_saved": 5,
+    "duration_seconds": 0.0,
+    "errors": []
+  },
+  "config": {
+    "min_posts_per_topic": 3,
+    "max_trending_topics": 10,
+    "posts_per_source_per_topic": 5
+  }
+}

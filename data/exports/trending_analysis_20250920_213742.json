@@ -1,0 +1,68 @@
+{
+  "analysis": {
+    "analysis_timestamp": "2025-09-20T13:37:40.402055+00:00",
+    "processing_time_seconds": 0.0,
+    "processed_posts_count": 99,
+    "trending_topics_count": 1,
+    "total_trending_posts": 6,
+    "sources_with_trending": [
+      "polkadot"
+    ],
+    "config": {
+      "min_posts_per_topic": 3,
+      "max_topics": 10,
+      "keyword_min_frequency": 2
+    }
+  },
+  "trending_topics": [
+    {
+      "name": "Polkadot",
+      "keywords": [
+        "Polkadot"
+      ],
+      "score": 13.788,
+      "post_count": 6,
+      "sources": [
+        "polkadot"
+      ],
+      "source_distribution": {
+        "polkadot": 6
+      },
+      "time_range": {
+        "earliest": "2025-05-12T07:01:32.540000+00:00",
+        "latest": "2025-09-19T14:16:42.742000+00:00",
+        "span_hours": 3127.2528338888887
+      },
+      "created_at": "2025-09-20T13:37:40.401463+00:00",
+      "sample_posts": [
+        {
+          "title": "Polkadot <> Merkle Science - Proposal #1586: Milestone Progress & Updates",
+          "url": "https://forum.polkadot.network/t/polkadot-merkle-science-proposal-1586-milestone-progress-updates/13679",
+          "source": "polkadot",
+          "engagement_score": 6.78
+        },
+        {
+          "title": "Hollar - Polkadot native stable coin",
+          "url": "https://forum.polkadot.network/t/hollar-polkadot-native-stable-coin/14977",
+          "source": "polkadot",
+          "engagement_score": 4.5600000000000005
+        }
+      ]
+    }
+  ],
+  "cycle_info": {
+    "timestamp": "2025-09-20T13:36:51.354305+00:00",
+    "status": "started",
+    "raw_posts_collected": 99,
+    "processed_posts": 99,
+    "trending_topics_found": 1,
+    "trending_posts_saved": 5,
+    "duration_seconds": 0.0,
+    "errors": []
+  },
+  "config": {
+    "min_posts_per_topic": 3,
+    "max_trending_topics": 10,
+    "posts_per_source_per_topic": 5
+  }
+}

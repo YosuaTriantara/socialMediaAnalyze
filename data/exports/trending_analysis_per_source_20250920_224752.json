@@ -1,0 +1,207 @@
+{
+  "mode": "per_source",
+  "cycle_info": {
+    "timestamp": "2025-09-20T14:47:12.748835+00:00",
+    "status": "started",
+    "raw_posts_collected": 101,
+    "processed_posts": 101,
+    "trending_topics_found": 5,
+    "trending_posts_saved": 13,
+    "duration_seconds": 0.0,
+    "errors": []
+  },
+  "config": {
+    "min_posts_per_topic": 3,
+    "max_trending_topics": 10,
+    "posts_per_source_per_topic": 5,
+    "topics_per_source": 3
+  },
+  "sources": {
+    "hackernews": {
+      "topic_count": 1,
+      "topics": [
+        {
+          "name": "hackernews: ai agents",
+          "keywords": [
+            "ai agents"
+          ],
+          "score": 18.8,
+          "post_count": 2,
+          "sources": [
+            "hackernews"
+          ],
+          "source_distribution": {
+            "hackernews": 2
+          },
+          "time_range": {
+            "earliest": "2025-09-19T21:49:37+00:00",
+            "latest": "2025-09-20T04:59:10+00:00",
+            "span_hours": 7.159166666666667
+          },
+          "created_at": "2025-09-20T14:47:51.689842+00:00",
+          "sample_posts": [
+            {
+              "title": "If you are good at code review, you will be good at using AI agents",
+              "url": "https://www.seangoedecke.com/ai-agents-and-code-review/",
+              "source": "hackernews",
+              "engagement_score": 314.5
+            },
+            {
+              "title": "Hidden risk in Notion 3.0 AI agents: Web search tool abuse for data exfiltration",
+              "url": "https://www.codeintegrity.ai/blog/notion",
+              "source": "hackernews",
+              "engagement_score": 308.0
+            }
+          ]
+        }
+      ]
+    },
+    "polkadot": {
+      "topic_count": 1,
+      "topics": [
+        {
+          "name": "polkadot: Polkadot",
+          "keywords": [
+            "Polkadot"
+          ],
+          "score": 13.163,
+          "post_count": 6,
+          "sources": [
+            "polkadot"
+          ],
+          "source_distribution": {
+            "polkadot": 6
+          },
+          "time_range": {
+            "earliest": "2025-05-12T07:01:32.540000+00:00",
+            "latest": "2025-09-19T14:16:42.742000+00:00",
+            "span_hours": 3127.2528338888887
+          },
+          "created_at": "2025-09-20T14:47:51.690721+00:00",
+          "sample_posts": [
+            {
+              "title": "Polkadot <> Merkle Science - Proposal #1586: Milestone Progress & Updates",
+              "url": "https://forum.polkadot.network/t/polkadot-merkle-science-proposal-1586-milestone-progress-updates/13679",
+              "source": "polkadot",
+              "engagement_score": 6.78
+            },
+            {
+              "title": "Hollar - Polkadot native stable coin",
+              "url": "https://forum.polkadot.network/t/hollar-polkadot-native-stable-coin/14977",
+              "source": "polkadot",
+              "engagement_score": 4.57
+            }
+          ]
+        }
+      ]
+    },
+    "producthunt": {
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "producthunt: best ai",
+          "keywords": [
+            "best ai"
+          ],
+          "score": 4.875,
+          "post_count": 2,
+          "sources": [
+            "producthunt"
+          ],
+          "source_distribution": {
+            "producthunt": 2
+          },
+          "time_range": {
+            "earliest": "2025-09-17T05:31:18+00:00",
+            "latest": "2025-09-18T13:34:57+00:00",
+            "span_hours": 32.060833333333335
+          },
+          "created_at": "2025-09-20T14:47:51.692027+00:00",
+          "sample_posts": [
+            {
+              "title": "ElevenLabs Studio 3.0",
+              "url": "https://www.producthunt.com/products/elevenlabs",
+              "source": "producthunt",
+              "engagement_score": 6.0
+            },
+            {
+              "title": "Thirty Calendar",
+              "url": "https://www.producthunt.com/products/thirty-calendar",
+              "source": "producthunt",
+              "engagement_score": 6.0
+            }
+          ]
+        },
+        {
+          "name": "producthunt: Liquid Glass",
+          "keywords": [
+            "Liquid Glass",
+            "liquid glass"
+          ],
+          "score": 4.6,
+          "post_count": 2,
+          "sources": [
+            "producthunt"
+          ],
+          "source_distribution": {
+            "producthunt": 2
+          },
+          "time_range": {
+            "earliest": "2025-09-15T23:49:35+00:00",
+            "latest": "2025-09-16T00:09:54+00:00",
+            "span_hours": 0.3386111111111111
+          },
+          "created_at": "2025-09-20T14:47:51.692045+00:00",
+          "sample_posts": [
+            {
+              "title": "Doneit 3.0",
+              "url": "https://www.producthunt.com/products/doneit",
+              "source": "producthunt",
+              "engagement_score": 6.0
+            },
+            {
+              "title": "Paste 6",
+              "url": "https://www.producthunt.com/products/paste",
+              "source": "producthunt",
+              "engagement_score": 6.0
+            }
+          ]
+        },
+        {
+          "name": "producthunt: one api",
+          "keywords": [
+            "one api"
+          ],
+          "score": 4.25,
+          "post_count": 2,
+          "sources": [
+            "producthunt"
+          ],
+          "source_distribution": {
+            "producthunt": 2
+          },
+          "time_range": {
+            "earliest": "2025-08-25T10:05:33+00:00",
+            "latest": "2025-09-15T12:51:31+00:00",
+            "span_hours": 506.7661111111111
+          },
+          "created_at": "2025-09-20T14:47:51.692001+00:00",
+          "sample_posts": [
+            {
+              "title": "Sudo AI",
+              "url": "https://www.producthunt.com/products/sudo-ai",
+              "source": "producthunt",
+              "engagement_score": 6.0
+            },
+            {
+              "title": "Person search API",
+              "url": "https://www.producthunt.com/products/crustdata-3",
+              "source": "producthunt",
+              "engagement_score": 6.0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

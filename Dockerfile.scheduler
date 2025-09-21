@@ -1,0 +1,43 @@
+FROM python:3.10-slim
+
+LABEL maintainer="AI Trends Collector"
+LABEL description="AI Trends Collector Cron Scheduler"
+
+# Set environment variables
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+
+# Create app directory
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    curl \
+    cron \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy requirements and install dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir requests
+
+# Copy scripts
+COPY scripts/api_client.py /app/
+COPY scripts/scheduler_entrypoint.sh /app/
+
+# Make scripts executable
+RUN chmod +x /app/scheduler_entrypoint.sh
+
+# Create cron log directory
+RUN mkdir -p /var/log/cron
+
+# Create non-root user for cron jobs
+RUN groupadd -r cronuser && useradd -r -g cronuser cronuser
+
+# Default environment variables
+ENV API_URL=http://ai-trends-api:8000
+ENV API_TOKEN=
+ENV CRON_SCHEDULE=0 */6 * * *
+ENV CRON_MODE=collect
+
+# Start cron in the background
+CMD ["/app/scheduler_entrypoint.sh"]

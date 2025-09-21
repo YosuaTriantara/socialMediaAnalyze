@@ -1,0 +1,105 @@
+{
+  "analysis": {
+    "analysis_timestamp": "2025-09-20T12:01:06.569680+00:00",
+    "processing_time_seconds": 0.0,
+    "processed_posts_count": 100,
+    "trending_topics_count": 2,
+    "total_trending_posts": 65,
+    "sources_with_trending": [
+      "polkadot",
+      "producthunt"
+    ],
+    "config": {
+      "min_posts_per_topic": 3,
+      "max_topics": 10,
+      "keyword_min_frequency": 2
+    }
+  },
+  "trending_topics": [
+    {
+      "name": "discussion + href + link",
+      "keywords": [
+        "discussion",
+        "href",
+        "link"
+      ],
+      "score": 33.425,
+      "post_count": 50,
+      "sources": [
+        "producthunt"
+      ],
+      "source_distribution": {
+        "producthunt": 50
+      },
+      "time_range": {
+        "earliest": "2025-05-28T06:20:21+00:00",
+        "latest": "2025-09-19T19:25:32+00:00",
+        "span_hours": 2749.086388888889
+      },
+      "created_at": "2025-09-20T12:01:06.569253+00:00",
+      "sample_posts": [
+        {
+          "title": "Animant 2.0",
+          "url": "https://www.producthunt.com/products/animant",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        },
+        {
+          "title": "Google Chrome with AI",
+          "url": "https://www.producthunt.com/products/chrome-ai-edition",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        }
+      ]
+    },
+    {
+      "name": "polkadot",
+      "keywords": [
+        "polkadot"
+      ],
+      "score": 20.57,
+      "post_count": 15,
+      "sources": [
+        "polkadot"
+      ],
+      "source_distribution": {
+        "polkadot": 15
+      },
+      "time_range": {
+        "earliest": "2025-05-12T07:01:32.540000+00:00",
+        "latest": "2025-09-20T11:38:36.433000+00:00",
+        "span_hours": 3148.6177480555552
+      },
+      "created_at": "2025-09-20T12:01:06.569289+00:00",
+      "sample_posts": [
+        {
+          "title": "Sponsorship for active devs and community members during Polkadot Symbiosis in Buenos Aires",
+          "url": "https://forum.polkadot.network/t/sponsorship-for-active-devs-and-community-members-during-polkadot-symbiosis-in-buenos-aires/14723",
+          "source": "polkadot",
+          "engagement_score": 484.24
+        },
+        {
+          "title": "Polkadot Builder Party - Hackathon Idea List",
+          "url": "https://forum.polkadot.network/t/polkadot-builder-party-hackathon-idea-list/14653",
+          "source": "polkadot",
+          "engagement_score": 55.07
+        }
+      ]
+    }
+  ],
+  "cycle_info": {
+    "timestamp": "2025-09-20T12:00:19.299336+00:00",
+    "status": "started",
+    "raw_posts_collected": 100,
+    "processed_posts": 100,
+    "trending_topics_found": 2,
+    "trending_posts_saved": 10,
+    "duration_seconds": 0.0,
+    "errors": []
+  },
+  "config": {
+    "min_posts_per_topic": 3,
+    "max_trending_topics": 10,
+    "posts_per_source_per_topic": 5
+  }
+}

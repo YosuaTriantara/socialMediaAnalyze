@@ -1,0 +1,27 @@
+{
+  "analysis": {
+    "analysis_timestamp": "2025-09-20T12:47:03.427211+00:00",
+    "processing_time_seconds": 0.0,
+    "processed_posts_count": 100,
+    "trending_topics_count": 0,
+    "total_trending_posts": 0,
+    "sources_with_trending": [],
+    "config": {}
+  },
+  "trending_topics": [],
+  "cycle_info": {
+    "timestamp": "2025-09-20T12:46:17.943470+00:00",
+    "status": "started",
+    "raw_posts_collected": 100,
+    "processed_posts": 100,
+    "trending_topics_found": 0,
+    "trending_posts_saved": 0,
+    "duration_seconds": 0.0,
+    "errors": []
+  },
+  "config": {
+    "min_posts_per_topic": 3,
+    "max_trending_topics": 10,
+    "posts_per_source_per_topic": 5
+  }
+}

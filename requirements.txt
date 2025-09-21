@@ -1,0 +1,30 @@
+# Core dependencies
+python-dotenv>=1.0.0
+requests>=2.31.0
+feedparser>=6.0.10
+beautifulsoup4>=4.12.0
+supabase>=1.0.0
+nltk>=3.8
+
+# Optional collectors (install as needed)
+praw>=7.7.0              # Reddit API
+google-search-results>=2.4.2  # SerpAPI for Twitter
+apify-client>=1.0.0      # Apify for Twitter scraping
+
+# Text processing and analysis
+textblob>=0.17.1
+scipy>=1.10.0            # For advanced analysis
+numpy>=1.24.0            # Mathematical operations
+
+# Development and testing
+pytest>=7.0.0
+python-decouple>=3.8
+black>=23.0.0            # Code formatting
+flake8>=6.0.0            # Linting
+
+# Production utilities
+gunicorn>=20.1.0         # WSGI server
+psutil>=5.9.0            # System monitoring
+schedule>=1.2.0          # Job scheduling
+fastapi
+uvicorn

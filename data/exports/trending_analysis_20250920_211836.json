@@ -1,0 +1,176 @@
+{
+  "analysis": {
+    "analysis_timestamp": "2025-09-20T13:18:34.566157+00:00",
+    "processing_time_seconds": 0.0,
+    "processed_posts_count": 98,
+    "trending_topics_count": 4,
+    "total_trending_posts": 43,
+    "sources_with_trending": [
+      "producthunt",
+      "polkadot"
+    ],
+    "config": {
+      "min_posts_per_topic": 3,
+      "max_topics": 10,
+      "keyword_min_frequency": 2
+    }
+  },
+  "trending_topics": [
+    {
+      "name": "Discussion",
+      "keywords": [
+        "Discussion",
+        "Link"
+      ],
+      "score": 19.131,
+      "post_count": 26,
+      "sources": [
+        "producthunt"
+      ],
+      "source_distribution": {
+        "producthunt": 26
+      },
+      "time_range": {
+        "earliest": "2025-07-17T06:08:09+00:00",
+        "latest": "2025-09-19T19:25:32+00:00",
+        "span_hours": 1549.2897222222223
+      },
+      "created_at": "2025-09-20T13:18:34.565268+00:00",
+      "sample_posts": [
+        {
+          "title": "Animant 2.0",
+          "url": "https://www.producthunt.com/products/animant",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        },
+        {
+          "title": "FlowBot",
+          "url": "https://www.producthunt.com/products/flowbot-2",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        }
+      ]
+    },
+    {
+      "name": "Polkadot",
+      "keywords": [
+        "Polkadot"
+      ],
+      "score": 13.788,
+      "post_count": 6,
+      "sources": [
+        "polkadot"
+      ],
+      "source_distribution": {
+        "polkadot": 6
+      },
+      "time_range": {
+        "earliest": "2025-05-12T07:01:32.540000+00:00",
+        "latest": "2025-09-19T14:16:42.742000+00:00",
+        "span_hours": 3127.2528338888887
+      },
+      "created_at": "2025-09-20T13:18:34.565290+00:00",
+      "sample_posts": [
+        {
+          "title": "Polkadot <> Merkle Science - Proposal #1586: Milestone Progress & Updates",
+          "url": "https://forum.polkadot.network/t/polkadot-merkle-science-proposal-1586-milestone-progress-updates/13679",
+          "source": "polkadot",
+          "engagement_score": 6.78
+        },
+        {
+          "title": "Hollar - Polkadot native stable coin",
+          "url": "https://forum.polkadot.network/t/hollar-polkadot-native-stable-coin/14977",
+          "source": "polkadot",
+          "engagement_score": 4.55
+        }
+      ]
+    },
+    {
+      "name": "Discussion",
+      "keywords": [
+        "Discussion",
+        "Link",
+        "The"
+      ],
+      "score": 8.319,
+      "post_count": 8,
+      "sources": [
+        "producthunt"
+      ],
+      "source_distribution": {
+        "producthunt": 8
+      },
+      "time_range": {
+        "earliest": "2025-09-12T18:02:27+00:00",
+        "latest": "2025-09-18T13:34:57+00:00",
+        "span_hours": 139.54166666666666
+      },
+      "created_at": "2025-09-20T13:18:34.565232+00:00",
+      "sample_posts": [
+        {
+          "title": "Google Chrome with AI",
+          "url": "https://www.producthunt.com/products/chrome-ai-edition",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        },
+        {
+          "title": "ElevenLabs Studio 3.0",
+          "url": "https://www.producthunt.com/products/elevenlabs",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        }
+      ]
+    },
+    {
+      "name": "Discussion",
+      "keywords": [
+        "Discussion",
+        "Link",
+        "one api"
+      ],
+      "score": 4.85,
+      "post_count": 3,
+      "sources": [
+        "producthunt"
+      ],
+      "source_distribution": {
+        "producthunt": 3
+      },
+      "time_range": {
+        "earliest": "2025-08-25T10:05:33+00:00",
+        "latest": "2025-09-15T19:03:56+00:00",
+        "span_hours": 512.9730555555556
+      },
+      "created_at": "2025-09-20T13:18:34.565280+00:00",
+      "sample_posts": [
+        {
+          "title": "Sudo AI",
+          "url": "https://www.producthunt.com/products/sudo-ai",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        },
+        {
+          "title": "Cardinal",
+          "url": "https://www.producthunt.com/products/cardinal-next-gen-document-processing",
+          "source": "producthunt",
+          "engagement_score": 6.0
+        }
+      ]
+    }
+  ],
+  "cycle_info": {
+    "timestamp": "2025-09-20T13:17:49.089439+00:00",
+    "status": "started",
+    "raw_posts_collected": 98,
+    "processed_posts": 98,
+    "trending_topics_found": 4,
+    "trending_posts_saved": 18,
+    "duration_seconds": 0.0,
+    "errors": []
+  },
+  "config": {
+    "min_posts_per_topic": 3,
+    "max_trending_topics": 10,
+    "posts_per_source_per_topic": 5
+  }
+}
